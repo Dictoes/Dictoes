@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Character Status and Quest Log">
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1713"/>
+      <stop offset="100%" stop-color="#14110E"/>
+    </linearGradient>
+    <linearGradient id="hpFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A82828"/>
+      <stop offset="100%" stop-color="#D33C3C"/>
+    </linearGradient>
+    <linearGradient id="stamFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1C6B3E"/>
+      <stop offset="100%" stop-color="#38C172"/>
+    </linearGradient>
+    <linearGradient id="xpFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A6A2C"/>
+      <stop offset="100%" stop-color="#F2C765"/>
+    </linearGradient>
+    <linearGradient id="barGloss" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFE29A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hpClip"><rect x="34" y="66" width="382" height="12" rx="2"/></clipPath>
+    <clipPath id="stamClip"><rect x="34" y="102" width="325" height="12" rx="2"/></clipPath>
+    <clipPath id="xpClip"><rect x="34" y="138" width="344" height="12" rx="2"/></clipPath>
+    <style>
+      .pixel { font-family: 'Courier New', Consolas, Monaco, monospace; }
+      .bar-sweep-1 { animation: barSweep 3.2s linear infinite; }
+      .bar-sweep-2 { animation: barSweep 3.2s linear 0.8s infinite; }
+      .bar-sweep-3 { animation: barSweep 3.2s linear 1.6s infinite; }
+      .pulse-dot { animation: dotPulse 1.8s ease-in-out infinite; }
+      .active-glow { animation: activePulse 1.4s ease-in-out infinite; }
+      @keyframes barSweep {
+        0% { transform: translateX(-110px); }
+        100% { transform: translateX(440px); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      @keyframes activePulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Transparent Canvas with Two Side-by-Side RPG Panels -->
+  <!-- LEFT PANEL: CHARACTER STATUS -->
+  <rect x="6" y="6" width="434" height="268" rx="4" fill="url(#panelBg)" stroke="#8A6A2C" stroke-width="2.5"/>
+  <rect x="12" y="12" width="422" height="256" fill="none" stroke="#2E2822" stroke-width="1"/>
+  <g fill="#F2C765">
+    <rect x="4" y="4" width="6" height="6"/>
+    <rect x="436" y="4" width="6" height="6"/>
+    <rect x="4" y="270" width="6" height="6"/>
+    <rect x="436" y="270" width="6" height="6"/>
+  </g>
+
+  <text x="26" y="34" class="pixel" font-size="13" font-weight="bold" letter-spacing="1.5" fill="#F2C765">⚔ CHARACTER STATUS</text>
+  <text x="418" y="34" text-anchor="end" class="pixel" font-size="11" fill="#A79A82">LVL 21</text>
+  <line x1="24" y1="44" x2="420" y2="44" stroke="#4A4038" stroke-width="1"/>
+
+  <!-- HP BAR -->
+  <text x="34" y="60" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">♥ HEALTH</text>
+  <text x="416" y="60" text-anchor="end" class="pixel" font-size="11" font-weight="bold" fill="#D33C3C">100 / 100</text>
+  <rect x="34" y="66" width="382" height="12" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="34" y="66" width="382" height="12" rx="2" fill="url(#hpFill)"/>
+  <g clip-path="url(#hpClip)">
+    <rect x="0" y="66" width="90" height="12" fill="url(#barGloss)" class="bar-sweep-1"/>
+  </g>
+
+  <!-- STAMINA BAR -->
+  <text x="34" y="96" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">⚡ STAMINA</text>
+  <text x="416" y="96" text-anchor="end" class="pixel" font-size="11" font-weight="bold" fill="#38C172">85 / 100</text>
+  <rect x="34" y="102" width="382" height="12" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="34" y="102" width="325" height="12" rx="2" fill="url(#stamFill)"/>
+  <g clip-path="url(#stamClip)">
+    <rect x="0" y="102" width="90" height="12" fill="url(#barGloss)" class="bar-sweep-2"/>
+  </g>
+
+  <!-- XP BAR -->
+  <text x="34" y="132" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">✦ XP QUEST</text>
+  <text x="416" y="132" text-anchor="end" class="pixel" font-size="11" font-weight="bold" fill="#F2C765">90%</text>
+  <rect x="34" y="138" width="382" height="12" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="34" y="138" width="344" height="12" rx="2" fill="url(#xpFill)"/>
+  <g clip-path="url(#xpClip)">
+    <rect x="0" y="138" width="90" height="12" fill="url(#barGloss)" class="bar-sweep-3"/>
+  </g>
+
+  <!-- Stat Grid -->
+  <rect x="24" y="162" width="396" height="96" rx="2" fill="#0E0C0A" stroke="#2E2822" stroke-width="1"/>
+  <text x="36" y="182" class="pixel" font-size="11" fill="#A79A82">CLASS:</text>
+  <text x="112" y="182" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">Software Developer</text>
+
+  <text x="36" y="202" class="pixel" font-size="11" fill="#A79A82">EXP:</text>
+  <text x="112" y="202" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">2+ Years Coding</text>
+  <text x="295" y="202" class="pixel" font-size="11" fill="#A79A82">GWA:</text>
+  <text x="338" y="202" class="pixel" font-size="11" font-weight="bold" fill="#F2C765">4.2</text>
+
+  <text x="36" y="222" class="pixel" font-size="11" fill="#A79A82">BASE:</text>
+  <text x="112" y="222" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">Minglanilla, Cebu, PH</text>
+
+  <text x="36" y="242" class="pixel" font-size="11" fill="#A79A82">SCHOOL:</text>
+  <text x="112" y="242" class="pixel" font-size="11" font-weight="bold" fill="#D9A441">Cebu Inst. of Technology - U</text>
+
+  <!-- RIGHT PANEL: QUEST LOG & MILESTONES -->
+  <rect x="460" y="6" width="434" height="268" rx="4" fill="url(#panelBg)" stroke="#8A6A2C" stroke-width="2.5"/>
+  <rect x="466" y="12" width="422" height="256" fill="none" stroke="#2E2822" stroke-width="1"/>
+  <g fill="#F2C765">
+    <rect x="458" y="4" width="6" height="6"/>
+    <rect x="890" y="4" width="6" height="6"/>
+    <rect x="458" y="270" width="6" height="6"/>
+    <rect x="890" y="270" width="6" height="6"/>
+  </g>
+
+  <text x="480" y="34" class="pixel" font-size="13" font-weight="bold" letter-spacing="1.5" fill="#F2C765">◆ QUEST LOG &amp; MILESTONES</text>
+  <text x="874" y="34" text-anchor="end" class="pixel" font-size="11" fill="#38C172">5 UNLOCKED</text>
+  <line x1="478" y1="44" x2="874" y2="44" stroke="#4A4038" stroke-width="1"/>
+
+  <!-- Quest Rows -->
+  <!-- Item 1 -->
+  <rect x="478" y="54" width="396" height="30" rx="2" fill="#0E0C0A" stroke="#2E2822" stroke-width="1"/>
+  <rect x="488" y="65" width="8" height="8" fill="#38C172" class="pulse-dot"/>
+  <text x="506" y="73" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">Java Certification (91%)</text>
+  <text x="864" y="73" text-anchor="end" class="pixel" font-size="10" font-weight="bold" fill="#38C172">[DONE]</text>
+
+  <!-- Item 2 -->
+  <rect x="478" y="90" width="396" height="30" rx="2" fill="#0E0C0A" stroke="#2E2822" stroke-width="1"/>
+  <rect x="488" y="101" width="8" height="8" fill="#38C172" class="pulse-dot"/>
+  <text x="506" y="109" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">280-Hr Immersion · PC &amp; Support</text>
+  <text x="864" y="109" text-anchor="end" class="pixel" font-size="10" font-weight="bold" fill="#38C172">[DONE]</text>
+
+  <!-- Item 3 -->
+  <rect x="478" y="126" width="396" height="30" rx="2" fill="#0E0C0A" stroke="#2E2822" stroke-width="1"/>
+  <rect x="488" y="137" width="8" height="8" fill="#38C172" class="pulse-dot"/>
+  <text x="506" y="145" class="pixel" font-size="11" font-weight="bold" fill="#E9DFC9">Technical Ops · CSS (2026–2027)</text>
+  <text x="864" y="145" text-anchor="end" class="pixel" font-size="10" font-weight="bold" fill="#38C172">[DONE]</text>
+
+  <!-- Item 4 (Active) -->
+  <rect x="478" y="162" width="396" height="30" rx="2" fill="#14110E" stroke="#8A6A2C" stroke-width="1"/>
+  <rect x="488" y="173" width="8" height="8" fill="#F2C765" class="active-glow"/>
+  <text x="506" y="181" class="pixel" font-size="11" font-weight="bold" fill="#F2C765">Become a Full-Stack Developer</text>
+  <text x="864" y="181" text-anchor="end" class="pixel" font-size="10" font-weight="bold" fill="#FF9A3C">[ACTIVE]</text>
+
+  <!-- Item 5 (Active) -->
+  <rect x="478" y="198" width="396" height="30" rx="2" fill="#14110E" stroke="#8A6A2C" stroke-width="1"/>
+  <rect x="488" y="209" width="8" height="8" fill="#F2C765" class="active-glow"/>
+  <text x="506" y="217" class="pixel" font-size="11" font-weight="bold" fill="#F2C765">Build More Web Apps &amp; 2D Games</text>
+  <text x="864" y="217" text-anchor="end" class="pixel" font-size="10" font-weight="bold" fill="#FF9A3C">[ACTIVE]</text>
+
+  <!-- Item 6 (Locked) -->
+  <rect x="478" y="234" width="396" height="28" rx="2" fill="#0E0C0A" stroke="#2E2822" stroke-width="1"/>
+  <polygon points="492,244 496,248 492,252 488,248" fill="#6E6455"/>
+  <text x="506" y="252" class="pixel" font-size="11" fill="#A79A82">Contribute to Open Source</text>
+  <text x="864" y="252" text-anchor="end" class="pixel" font-size="10" fill="#6E6455">[LOCKED]</text>
+</svg>

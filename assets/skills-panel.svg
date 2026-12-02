@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="Skill Tree and Mastery">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B1713"/>
+      <stop offset="100%" stop-color="#14110E"/>
+    </linearGradient>
+    <linearGradient id="uniqueBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B86214"/>
+      <stop offset="100%" stop-color="#E68A2E"/>
+    </linearGradient>
+    <linearGradient id="rareBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2D6F9E"/>
+      <stop offset="100%" stop-color="#4FA6E0"/>
+    </linearGradient>
+    <linearGradient id="commonBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7D766B"/>
+      <stop offset="100%" stop-color="#C9C2B4"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFE29A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="34" y="84" width="361" height="10" rx="2"/></clipPath>
+    <clipPath id="c2"><rect x="34" y="134" width="342" height="10" rx="2"/></clipPath>
+    <clipPath id="c3"><rect x="34" y="184" width="311" height="10" rx="2"/></clipPath>
+    <clipPath id="c4"><rect x="34" y="234" width="296" height="10" rx="2"/></clipPath>
+    <clipPath id="c5"><rect x="478" y="84" width="281" height="10" rx="2"/></clipPath>
+    <clipPath id="c6"><rect x="478" y="134" width="266" height="10" rx="2"/></clipPath>
+    <clipPath id="c7"><rect x="478" y="184" width="273" height="10" rx="2"/></clipPath>
+    <clipPath id="c8"><rect x="478" y="234" width="289" height="10" rx="2"/></clipPath>
+    <style>
+      .pixel { font-family: 'Courier New', Consolas, Monaco, monospace; }
+      .s1 { animation: swL 3.4s linear infinite; }
+      .s2 { animation: swL 3.4s linear 0.6s infinite; }
+      .s3 { animation: swL 3.4s linear 1.2s infinite; }
+      .s4 { animation: swL 3.4s linear 1.8s infinite; }
+      .s5 { animation: swR 3.4s linear 0.3s infinite; }
+      .s6 { animation: swR 3.4s linear 0.9s infinite; }
+      .s7 { animation: swR 3.4s linear 1.5s infinite; }
+      .s8 { animation: swR 3.4s linear 2.1s infinite; }
+      @keyframes swL {
+        0% { transform: translateX(-80px); }
+        100% { transform: translateX(440px); }
+      }
+      @keyframes swR {
+        0% { transform: translateX(360px); }
+        100% { transform: translateX(880px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Panel Frame -->
+  <rect x="6" y="6" width="888" height="258" rx="4" fill="url(#bg)" stroke="#8A6A2C" stroke-width="2.5"/>
+  <rect x="12" y="12" width="876" height="246" fill="none" stroke="#2E2822" stroke-width="1"/>
+  <g fill="#F2C765">
+    <rect x="4" y="4" width="6" height="6"/>
+    <rect x="890" y="4" width="6" height="6"/>
+    <rect x="4" y="260" width="6" height="6"/>
+    <rect x="890" y="260" width="6" height="6"/>
+  </g>
+
+  <!-- Header -->
+  <text x="26" y="36" class="pixel" font-size="14" font-weight="bold" letter-spacing="1.5" fill="#F2C765">★ SKILL TREE &amp; MASTERY</text>
+  <text x="874" y="36" text-anchor="end" class="pixel" font-size="11" fill="#A79A82">RARITY TIERS: <tspan fill="#E68A2E" font-weight="bold">UNIQUE</tspan> · <tspan fill="#4FA6E0" font-weight="bold">RARE</tspan> · <tspan fill="#C9C2B4" font-weight="bold">COMMON</tspan></text>
+  <line x1="24" y1="46" x2="876" y2="46" stroke="#4A4038" stroke-width="1"/>
+
+  <!-- LEFT COLUMN -->
+  <!-- 1: HTML5 & CSS3 (95% UNIQUE) -->
+  <text x="34" y="74" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">HTML5 &amp; CSS3</text>
+  <rect x="292" y="61" width="64" height="16" rx="2" fill="#2E1B0B" stroke="#E68A2E" stroke-width="1"/>
+  <text x="324" y="73" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#E68A2E">UNIQUE</text>
+  <text x="414" y="74" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#F2C765">95%</text>
+  <rect x="34" y="84" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="34" y="84" width="361" height="10" rx="2" fill="url(#uniqueBar)"/>
+  <g clip-path="url(#c1)"><rect x="0" y="84" width="80" height="10" fill="url(#shimmer)" class="s1"/></g>
+
+  <!-- 2: JavaScript & React (90% UNIQUE) -->
+  <text x="34" y="124" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">JavaScript &amp; React</text>
+  <rect x="292" y="111" width="64" height="16" rx="2" fill="#2E1B0B" stroke="#E68A2E" stroke-width="1"/>
+  <text x="324" y="123" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#E68A2E">UNIQUE</text>
+  <text x="414" y="124" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#F2C765">90%</text>
+  <rect x="34" y="134" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="34" y="134" width="342" height="10" rx="2" fill="url(#uniqueBar)"/>
+  <g clip-path="url(#c2)"><rect x="0" y="134" width="80" height="10" fill="url(#shimmer)" class="s2"/></g>
+
+  <!-- 3: Python & Django (82% RARE) -->
+  <text x="34" y="174" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">Python &amp; Django</text>
+  <rect x="292" y="161" width="64" height="16" rx="2" fill="#0E1E2B" stroke="#4FA6E0" stroke-width="1"/>
+  <text x="324" y="173" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#4FA6E0">RARE</text>
+  <text x="414" y="174" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#4FA6E0">82%</text>
+  <rect x="34" y="184" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="34" y="184" width="311" height="10" rx="2" fill="url(#rareBar)"/>
+  <g clip-path="url(#c3)"><rect x="0" y="184" width="80" height="10" fill="url(#shimmer)" class="s3"/></g>
+
+  <!-- 4: SQL · MySQL · Supabase (78% RARE) -->
+  <text x="34" y="224" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">SQL · MySQL · Supabase</text>
+  <rect x="292" y="211" width="64" height="16" rx="2" fill="#0E1E2B" stroke="#4FA6E0" stroke-width="1"/>
+  <text x="324" y="223" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#4FA6E0">RARE</text>
+  <text x="414" y="224" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#4FA6E0">78%</text>
+  <rect x="34" y="234" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="34" y="234" width="296" height="10" rx="2" fill="url(#rareBar)"/>
+  <g clip-path="url(#c4)"><rect x="0" y="234" width="80" height="10" fill="url(#shimmer)" class="s4"/></g>
+
+  <!-- Center Vertical Divider -->
+  <line x1="446" y1="60" x2="446" y2="246" stroke="#2E2822" stroke-width="2"/>
+
+  <!-- RIGHT COLUMN -->
+  <!-- 5: Java · Kotlin · Android (74% RARE) -->
+  <text x="478" y="74" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">Java · Kotlin · Android</text>
+  <rect x="736" y="61" width="64" height="16" rx="2" fill="#0E1E2B" stroke="#4FA6E0" stroke-width="1"/>
+  <text x="768" y="73" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#4FA6E0">RARE</text>
+  <text x="858" y="74" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#4FA6E0">74%</text>
+  <rect x="478" y="84" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="478" y="84" width="281" height="10" rx="2" fill="url(#rareBar)"/>
+  <g clip-path="url(#c5)"><rect x="0" y="84" width="80" height="10" fill="url(#shimmer)" class="s5"/></g>
+
+  <!-- 6: LibGDX · 2D Game Dev (70% RARE) -->
+  <text x="478" y="124" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">LibGDX · 2D Game Dev</text>
+  <rect x="736" y="111" width="64" height="16" rx="2" fill="#0E1E2B" stroke="#4FA6E0" stroke-width="1"/>
+  <text x="768" y="123" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#4FA6E0">RARE</text>
+  <text x="858" y="124" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#4FA6E0">70%</text>
+  <rect x="478" y="134" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="478" y="134" width="266" height="10" rx="2" fill="url(#rareBar)"/>
+  <g clip-path="url(#c6)"><rect x="0" y="134" width="80" height="10" fill="url(#shimmer)" class="s6"/></g>
+
+  <!-- 7: PHP · C · Networking (72% COMMON) -->
+  <text x="478" y="174" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">PHP · C · Networking</text>
+  <rect x="736" y="161" width="64" height="16" rx="2" fill="#1F1D19" stroke="#C9C2B4" stroke-width="1"/>
+  <text x="768" y="173" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#C9C2B4">COMMON</text>
+  <text x="858" y="174" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#C9C2B4">72%</text>
+  <rect x="478" y="184" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="478" y="184" width="273" height="10" rx="2" fill="url(#commonBar)"/>
+  <g clip-path="url(#c7)"><rect x="0" y="184" width="80" height="10" fill="url(#shimmer)" class="s7"/></g>
+
+  <!-- 8: Figma · Canva · Git (76% RARE) -->
+  <text x="478" y="224" class="pixel" font-size="12" font-weight="bold" fill="#E9DFC9">Figma · Canva · Git</text>
+  <rect x="736" y="211" width="64" height="16" rx="2" fill="#0E1E2B" stroke="#4FA6E0" stroke-width="1"/>
+  <text x="768" y="223" text-anchor="middle" class="pixel" font-size="10" font-weight="bold" fill="#4FA6E0">RARE</text>
+  <text x="858" y="224" text-anchor="end" class="pixel" font-size="12" font-weight="bold" fill="#4FA6E0">76%</text>
+  <rect x="478" y="234" width="380" height="10" rx="2" fill="#0E0C0A" stroke="#4A4038" stroke-width="1"/>
+  <rect x="478" y="234" width="289" height="10" rx="2" fill="url(#rareBar)"/>
+  <g clip-path="url(#c8)"><rect x="0" y="234" width="80" height="10" fill="url(#shimmer)" class="s8"/></g>
+</svg>

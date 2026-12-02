@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="John Benedict B. Nacua - Pixel RPG Developer Banner">
+  <defs>
+    <linearGradient id="stoneBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E0C0A"/>
+      <stop offset="50%" stop-color="#1B1713"/>
+      <stop offset="100%" stop-color="#0E0C0A"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D9A441"/>
+      <stop offset="50%" stop-color="#F2C765"/>
+      <stop offset="100%" stop-color="#D9A441"/>
+    </linearGradient>
+    <linearGradient id="shimmerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A6A2C" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FF9A3C" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#FFE29A" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#FF9A3C" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8A6A2C" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="torchGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE29A" stop-opacity="0.5"/>
+      <stop offset="45%" stop-color="#FF9A3C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E14E1F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stoneBricks" width="48" height="24" patternUnits="userSpaceOnUse">
+      <rect width="48" height="24" fill="none"/>
+      <path d="M0 0 H48 M0 12 H48 M24 0 V12 M0 12 V24 M48 12 V24" stroke="#2E2822" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+    <clipPath id="trimClip">
+      <rect x="24" y="216" width="852" height="4"/>
+    </clipPath>
+    <style>
+      .pixel { font-family: 'Courier New', Consolas, Monaco, monospace; }
+      .glow-pulse { animation: glowPulse 3.2s ease-in-out infinite; }
+      .flame-outer { animation: flameFlicker 0.55s steps(2) infinite; transform-origin: center bottom; }
+      .flame-mid { animation: flameFlicker 0.4s steps(2) infinite reverse; transform-origin: center bottom; }
+      .flame-core { animation: corePulse 0.35s steps(2) infinite; }
+      .torch-halo { animation: haloPulse 1.8s ease-in-out infinite; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      .shimmer { animation: sweep 3.6s linear infinite; }
+      .ember1 { animation: rise1 3.4s linear infinite; }
+      .ember2 { animation: rise2 4.1s linear 0.8s infinite; }
+      .ember3 { animation: rise3 2.9s linear 1.5s infinite; }
+      .ember4 { animation: rise1 3.8s linear 2.1s infinite; }
+      .ember5 { animation: rise2 3.2s linear 0.4s infinite; }
+      .ember6 { animation: rise3 4.4s linear 1.9s infinite; }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.92; }
+        50% { opacity: 1; }
+      }
+      @keyframes flameFlicker {
+        0% { transform: scaleY(1) scaleX(1); opacity: 0.95; }
+        50% { transform: scaleY(1.12) scaleX(0.92); opacity: 1; }
+        100% { transform: scaleY(0.92) scaleX(1.06); opacity: 0.88; }
+      }
+      @keyframes corePulse {
+        0% { opacity: 1; }
+        50% { opacity: 0.72; }
+        100% { opacity: 1; }
+      }
+      @keyframes haloPulse {
+        0%, 100% { opacity: 0.75; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-260px); }
+        100% { transform: translateX(920px); }
+      }
+      @keyframes rise1 {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        15% { opacity: 0.95; }
+        80% { opacity: 0.7; }
+        100% { transform: translate(-8px, -78px); opacity: 0; }
+      }
+      @keyframes rise2 {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        20% { opacity: 0.9; }
+        85% { opacity: 0.5; }
+        100% { transform: translate(10px, -92px); opacity: 0; }
+      }
+      @keyframes rise3 {
+        0% { transform: translate(0px, 0px); opacity: 0; }
+        18% { opacity: 0.85; }
+        75% { opacity: 0.6; }
+        100% { transform: translate(-4px, -68px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Stone Tablet -->
+  <rect width="900" height="240" rx="4" fill="url(#stoneBg)"/>
+  <rect x="10" y="10" width="880" height="220" fill="url(#stoneBricks)"/>
+
+  <!-- Chiseled Double Gold Frame -->
+  <rect x="10" y="10" width="880" height="220" fill="none" stroke="#8A6A2C" stroke-width="3"/>
+  <rect x="18" y="18" width="864" height="204" fill="none" stroke="#D9A441" stroke-width="2"/>
+  <rect x="22" y="22" width="856" height="196" fill="none" stroke="#2E2822" stroke-width="1"/>
+
+  <!-- Corner Pixel Rivets -->
+  <g fill="#F2C765">
+    <rect x="14" y="14" width="8" height="8"/>
+    <rect x="878" y="14" width="8" height="8"/>
+    <rect x="14" y="218" width="8" height="8"/>
+    <rect x="878" y="218" width="8" height="8"/>
+  </g>
+  <g fill="#4A4038">
+    <rect x="26" y="26" width="4" height="4"/>
+    <rect x="870" y="26" width="4" height="4"/>
+    <rect x="26" y="210" width="4" height="4"/>
+    <rect x="870" y="210" width="4" height="4"/>
+  </g>
+
+  <!-- Left Wall Torch -->
+  <g transform="translate(88, 126)">
+    <circle cx="0" cy="-28" r="64" fill="url(#torchGlow)" class="torch-halo"/>
+    <!-- Stone Bracket -->
+    <rect x="-14" y="10" width="28" height="10" fill="#4A4038" stroke="#0E0C0A" stroke-width="1"/>
+    <rect x="-10" y="20" width="20" height="16" fill="#2E2822" stroke="#0E0C0A" stroke-width="1"/>
+    <!-- Wooden Handle -->
+    <rect x="-5" y="-12" width="10" height="26" fill="#6E4726"/>
+    <rect x="-7" y="-16" width="14" height="6" fill="#4A4038"/>
+    <!-- Pixel Flame -->
+    <g class="flame-outer">
+      <rect x="-10" y="-34" width="20" height="18" fill="#E14E1F"/>
+      <rect x="-6" y="-44" width="12" height="12" fill="#E14E1F"/>
+      <rect x="-2" y="-50" width="4" height="6" fill="#E14E1F"/>
+    </g>
+    <g class="flame-mid">
+      <rect x="-7" y="-32" width="14" height="15" fill="#FF9A3C"/>
+      <rect x="-4" y="-40" width="8" height="10" fill="#FF9A3C"/>
+    </g>
+    <g class="flame-core">
+      <rect x="-4" y="-28" width="8" height="10" fill="#FFE29A"/>
+      <rect x="-2" y="-34" width="4" height="6" fill="#FFE29A"/>
+    </g>
+    <!-- Rising Embers -->
+    <rect x="-8" y="-38" width="3" height="3" fill="#FFE29A" class="ember1"/>
+    <rect x="5" y="-42" width="3" height="3" fill="#FF9A3C" class="ember2"/>
+    <rect x="-2" y="-46" width="2" height="2" fill="#FFE29A" class="ember3"/>
+    <rect x="8" y="-34" width="2" height="2" fill="#E14E1F" class="ember4"/>
+    <rect x="-10" y="-30" width="3" height="3" fill="#FF9A3C" class="ember5"/>
+  </g>
+
+  <!-- Right Wall Torch -->
+  <g transform="translate(812, 126)">
+    <circle cx="0" cy="-28" r="64" fill="url(#torchGlow)" class="torch-halo"/>
+    <!-- Stone Bracket -->
+    <rect x="-14" y="10" width="28" height="10" fill="#4A4038" stroke="#0E0C0A" stroke-width="1"/>
+    <rect x="-10" y="20" width="20" height="16" fill="#2E2822" stroke="#0E0C0A" stroke-width="1"/>
+    <!-- Wooden Handle -->
+    <rect x="-5" y="-12" width="10" height="26" fill="#6E4726"/>
+    <rect x="-7" y="-16" width="14" height="6" fill="#4A4038"/>
+    <!-- Pixel Flame -->
+    <g class="flame-outer">
+      <rect x="-10" y="-34" width="20" height="18" fill="#E14E1F"/>
+      <rect x="-6" y="-44" width="12" height="12" fill="#E14E1F"/>
+      <rect x="-2" y="-50" width="4" height="6" fill="#E14E1F"/>
+    </g>
+    <g class="flame-mid">
+      <rect x="-7" y="-32" width="14" height="15" fill="#FF9A3C"/>
+      <rect x="-4" y="-40" width="8" height="10" fill="#FF9A3C"/>
+    </g>
+    <g class="flame-core">
+      <rect x="-4" y="-28" width="8" height="10" fill="#FFE29A"/>
+      <rect x="-2" y="-34" width="4" height="6" fill="#FFE29A"/>
+    </g>
+    <!-- Rising Embers -->
+    <rect x="6" y="-38" width="3" height="3" fill="#FFE29A" class="ember2"/>
+    <rect x="-7" y="-42" width="3" height="3" fill="#FF9A3C" class="ember1"/>
+    <rect x="2" y="-46" width="2" height="2" fill="#FFE29A" class="ember6"/>
+    <rect x="-9" y="-34" width="2" height="2" fill="#E14E1F" class="ember3"/>
+    <rect x="10" y="-30" width="3" height="3" fill="#FF9A3C" class="ember4"/>
+  </g>
+
+  <!-- Ambient Floating Embers Across Center -->
+  <rect x="240" y="192" width="3" height="3" fill="#FF9A3C" class="ember5"/>
+  <rect x="370" y="198" width="2" height="2" fill="#FFE29A" class="ember6"/>
+  <rect x="540" y="196" width="3" height="3" fill="#FF9A3C" class="ember3"/>
+  <rect x="665" y="192" width="2" height="2" fill="#FFE29A" class="ember4"/>
+
+  <!-- Top RPG Quest Tag -->
+  <g transform="translate(450, 56)">
+    <rect x="-215" y="-16" width="430" height="24" rx="2" fill="#14110E" stroke="#8A6A2C" stroke-width="1.5"/>
+    <text x="0" y="1" text-anchor="middle" class="pixel" font-size="12" font-weight="bold" letter-spacing="1.5" fill="#D9A441">[ ★ LVL 21 · SOFTWARE DEVELOPER · CIT-U ★ ]</text>
+  </g>
+
+  <!-- Main Character Name -->
+  <g class="glow-pulse">
+    <text x="452" y="118" text-anchor="middle" class="pixel" font-size="33" font-weight="bold" letter-spacing="2" fill="#0E0C0A">JOHN BENEDICT B. NACUA</text>
+    <text x="450" y="116" text-anchor="middle" class="pixel" font-size="33" font-weight="bold" letter-spacing="2" fill="url(#goldText)">JOHN BENEDICT B. NACUA</text>
+  </g>
+
+  <!-- Decorative Rule -->
+  <line x1="210" y1="136" x2="690" y2="136" stroke="#8A6A2C" stroke-width="1.5"/>
+  <polygon points="450,131 456,136 450,141 444,136" fill="#F2C765"/>
+
+  <!-- Subtitle with Blinking Pixel Cursor -->
+  <text x="444" y="166" text-anchor="middle" class="pixel" font-size="15" letter-spacing="1" fill="#E9DFC9">@Dictoes  ·  Turning Ideas Into Useful Software</text>
+  <rect x="664" y="153" width="9" height="15" fill="#F2C765" class="cursor"/>
+
+  <!-- Bottom Location / Guild Line -->
+  <text x="450" y="194" text-anchor="middle" class="pixel" font-size="12" letter-spacing="1.2" fill="#A79A82">MINGLANILLA, CEBU  ·  FULL-STACK QUEST  ·  PORTFOLIO: DICTOES/PORTFOLIO</text>
+
+  <!-- Bottom Animated Torchlight Shimmer Bar -->
+  <rect x="24" y="216" width="852" height="4" fill="#2E2822"/>
+  <g clip-path="url(#trimClip)">
+    <rect x="0" y="216" width="240" height="4" fill="url(#shimmerGrad)" class="shimmer"/>
+  </g>
+</svg>
