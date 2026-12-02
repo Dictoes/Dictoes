@@ -122,10 +122,6 @@
   <a href="https://github.com/Dictoes">
     <img src="https://streak-stats.demolab.com?user=Dictoes&theme=dark&background=1B1713&border=8A6A2C&stroke=4A4038&ring=D9A441&fire=FF9A3C&currStreakNum=F2C765&sideNums=E9DFC9&currStreakLabel=F2C765&sideLabels=A79A82&dates=A79A82&hide_border=false" alt="GitHub Streak Stats" />
   </a>
-  <br/><br/>
-  <a href="https://github.com/Dictoes">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dictoes&bg_color=1B1713&color=E9DFC9&line=D9A441&point=FF9A3C&area=true&area_color=D9A441&hide_border=false&border_color=8A6A2C&custom_title=Contribution%20Activity%20Scroll" alt="GitHub Activity Graph" width="100%" />
-  </a>
 </div>
 
 <br/>
